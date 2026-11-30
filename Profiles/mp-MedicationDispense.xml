@@ -45,27 +45,6 @@
             <comment value="MedicationDispense"/>
          </mapping>
       </element>
-      <element id="MedicationDispense.extension:medicationDispenseAdditionalInformation">
-         <path value="MedicationDispense.extension"/>
-         <sliceName value="medicationDispenseAdditionalInformation"/>
-         <type>
-            <code value="Extension"/>
-            <profile value="http://nictiz.nl/fhir/StructureDefinition/ext-MedicationDispense.MedicationDispenseAdditionalInformation"/>
-         </type>
-      </element>
-      <element id="MedicationDispense.extension:medicationDispenseAdditionalInformation.value[x]">
-         <path value="MedicationDispense.extension.value[x]"/>
-         <mapping>
-            <identity value="mp-dataset-mp9-300-rc2-20260213"/>
-            <map value="mp-dataelement9x-357"/>
-            <comment value="MedicationDispenseAdditionalInformation"/>
-         </mapping>
-         <mapping>
-            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
-            <map value="mp-dataelement9x-357"/>
-            <comment value="MedicationDispenseAdditionalInformation"/>
-         </mapping>
-      </element>
       <element id="MedicationDispense.extension:requestDate">
          <path value="MedicationDispense.extension"/>
          <sliceName value="requestDate"/>
