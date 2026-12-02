@@ -139,6 +139,9 @@
          be recorded in the other structured elements of the instructions for use. Additional instructionsmust not conflict 
          with other elements of other medication building blocks; medication areement, administration agreement, 
          variable dosing regimen and medication use."/>
+         <comment value="Please note that in contrast to the MP9 dataset, this AdditionalInstructions 
+         concept is grouped under the DosingInstructions concept. This `.additionalInstruction` element shall 
+         have the same value when there are multiple DosingInstructions."/>
          <alias value="AanvullendeInstructie"/>
          <binding>
             <strength value="required"/>
