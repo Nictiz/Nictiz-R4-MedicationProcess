@@ -134,6 +134,9 @@
             <identity value="mp-dataset-mp9-300-rc2-20260213"/>
             <map value="mp-dataelement9x-418"/>
             <comment value="CopyIndicator"/>
+            <definition value="Indicates whether the concept is original or a copy from another source system
+            &#xD;&#xA;&#xD;&#xA;The value ‘true’ is used when the medication use originates from another source system 
+            and is sent as a copy. The value ‘false’ is used when the medication use is the original concept." />
          </mapping>
          <mapping>
             <identity value="mp-dataset-mp9-300-rc3-20260728"/>
