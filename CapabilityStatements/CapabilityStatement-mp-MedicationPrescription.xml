@@ -158,6 +158,20 @@
         <code value="create"/>
       </interaction>
     </resource>
+    <resource>
+      <type value="Condition"/>
+      <supportedProfile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-Condition"/>
+      <interaction>
+        <code value="create"/>
+      </interaction>
+    </resource>
+    <resource>
+      <type value="Encounter"/>
+      <supportedProfile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-Encounter"/>
+      <interaction>
+        <code value="create"/>
+      </interaction>
+    </resource>
     <interaction>
       <code value="transaction"/>
     </interaction>
