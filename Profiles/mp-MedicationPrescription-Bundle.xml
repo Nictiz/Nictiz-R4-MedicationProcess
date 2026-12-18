@@ -222,5 +222,31 @@
             <profile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-BodyWeight"/>
          </type>
       </element>
+      <element id="Bundle.entry:problem">
+         <path value="Bundle.entry"/>
+         <sliceName value="problem"/>
+         <max value="1"/>
+      </element>
+      <element id="Bundle.entry:problem.resource">
+         <path value="Bundle.entry.resource"/>
+         <min value="1"/>
+         <type>
+            <code value="Resource"/>
+            <profile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-Condition"/>
+         </type>
+      </element>
+       <element id="Bundle.entry:contact">
+         <path value="Bundle.entry"/>
+         <sliceName value="contact"/>
+         <max value="1"/>
+      </element>
+      <element id="Bundle.entry:contact.resource">
+         <path value="Bundle.entry.resource"/>
+         <min value="1"/>
+         <type>
+            <code value="Resource"/>
+            <profile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-Encounter"/>
+         </type>
+      </element>
    </differential>
 </StructureDefinition>
