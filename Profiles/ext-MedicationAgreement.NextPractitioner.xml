@@ -48,6 +48,11 @@
             <targetProfile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-PractitionerRole"/>
             <targetProfile value="http://hl7.org/fhir/StructureDefinition/Organization"/>
          </type>
+         <mapping>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
+            <map value="mp-dataelement9x-1382"/>
+            <comment value="VolgendeBehandelaar"/>
+         </mapping>
       </element>
    </differential>
 </StructureDefinition>

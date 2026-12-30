@@ -45,6 +45,11 @@
             <strength value="required"/>
             <valueSet value="http://decor.nictiz.nl/fhir/ValueSet/2.16.840.1.113883.2.4.3.11.60.20.77.11.47--20240131165054"/>
          </binding>
+         <mapping>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
+            <map value="mp-dataelement9x-444"/>
+            <comment value="MedicatietoedieningRedenVanAfwijken"/>
+         </mapping>
       </element>
    </differential>
 </StructureDefinition>

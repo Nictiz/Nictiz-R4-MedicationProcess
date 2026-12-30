@@ -59,6 +59,11 @@
          <type>
             <code value="Duration"/>
          </type>
+         <mapping>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
+            <map value="mp-dataelement9x-53"/>
+            <comment value="HerhaalperiodeCyclischSchema"/>
+         </mapping>
       </element>
    </differential>
 </StructureDefinition>

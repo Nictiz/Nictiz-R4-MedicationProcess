@@ -57,6 +57,26 @@
          <type>
             <code value="dateTime"/>
          </type>
+         <mapping>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
+            <map value="mp-dataelement9x-1480"/>
+            <comment value="MA RegistratieDatumTijd"/>
+         </mapping>
+         <mapping>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
+            <map value="mp-dataelement9x-1483"/>
+            <comment value="WDS RegistratieDatumTijd"/>
+         </mapping>
+         <mapping>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
+            <map value="mp-dataelement9x-1481"/>
+            <comment value="TA RegistratieDatumTijd"/>
+         </mapping>
+         <mapping>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
+            <map value="mp-dataelement9x-1482"/>
+            <comment value="MTD RegistratieDatumTijd"/>
+         </mapping>
       </element>
    </differential>
 </StructureDefinition>

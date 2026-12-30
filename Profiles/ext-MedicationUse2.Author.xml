@@ -49,6 +49,11 @@
             <targetProfile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-Patient"/>
             <targetProfile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-PractitionerRole"/>
          </type>
+         <mapping>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
+            <map value="mp-dataelement9x-623"/>
+            <comment value="Auteur"/>
+         </mapping>
       </element>
    </differential>
 </StructureDefinition>

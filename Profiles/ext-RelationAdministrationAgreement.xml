@@ -51,7 +51,7 @@
             <targetProfile value="http://nictiz.nl/fhir/StructureDefinition/mp-AdministrationAgreement"/>
          </type>
          <mapping>
-            <identity value="mp-dataset-mp9-300-rc2-20260213"/>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
             <map value="mp-dataelement9x-1380"/>
             <comment value="RelatieToedieningsafspraak"/>
          </mapping>
