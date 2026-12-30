@@ -1,13 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
-   <id value="ext-RelationToNewMedicationAgreement"/>
+   <id value="ext-Communication.RelationToNewMedicationAgreement"/>
    <url value="http://nictiz.nl/fhir/StructureDefinition/ext-Communication.RelationToNewMedicationAgreement"/>
    <version value="2.0.0-rc.8"/>
    <name value="ExtCommunicationRelationToNewMedicationAgreement"/>
    <title value="ext Communication.RelationToNewMedicationAgreement"/>
    <status value="active"/>
    <publisher value="Nictiz"/>
+   <contact>
+      <name value="Nictiz"/>
+      <telecom>
+         <system value="url"/>
+         <value value="https://www.nictiz.nl"/>
+         <use value="work"/>
+      </telecom>
+   </contact>
    <description value="Relation from a reply (Communication) to the newly created MedicationAgreement that results from an accepted or accepted-with-changes proposal."/>
+   <copyright value="Copyright and related rights waived via CC0, https://creativecommons.org/publicdomain/zero/1.0/. This does not apply to information from third parties, for example a medical terminology system. The implementer alone is responsible for identifying and obtaining any necessary licenses or authorizations to utilize third party IP in connection with the specification or otherwise."/>
    <fhirVersion value="4.0.1"/>
    <kind value="complex-type"/>
    <abstract value="false"/>
