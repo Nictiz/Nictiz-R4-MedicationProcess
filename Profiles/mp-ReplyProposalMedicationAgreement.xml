@@ -81,6 +81,40 @@
             <code value="actionable"/>
          </patternCoding>
       </element>
+      <!-- MP-2033: relation to the accepted (new) MedicationAgreement -->
+      <element id="Communication.extension">
+         <path value="Communication.extension"/>
+         <slicing>
+            <discriminator>
+               <type value="value"/>
+               <path value="url"/>
+            </discriminator>
+            <rules value="open"/>
+         </slicing>
+      </element>
+      <element id="Communication.extension:relationToNewMedicationAgreement">
+         <path value="Communication.extension"/>
+         <sliceName value="relationToNewMedicationAgreement"/>
+         <short value="RelationToNewMedicationAgreement"/>
+         <definition value="Relation from this reply to the new medication agreement building block that is accepted (possibly with changes)."/>
+         <min value="0"/>
+         <max value="1"/>
+         <type>
+            <code value="Extension"/>
+         </type>
+      </element>
+      <element id="Communication.extension:relationToNewMedicationAgreement.url">
+         <path value="Communication.extension.url"/>
+         <fixedUri value="http://nictiz.nl/fhir/StructureDefinition/ext-Communication.RelationToNewMedicationAgreement"/>
+      </element>
+      <element id="Communication.extension:relationToNewMedicationAgreement.value[x]">
+         <path value="Communication.extension.value[x]"/>
+         <min value="1"/>
+         <type>
+            <code value="Reference"/>
+            <targetProfile value="http://nictiz.nl/fhir/StructureDefinition/mp-MedicationAgreement"/>
+         </type>
+      </element>
       <element id="Communication.identifier">
          <path value="Communication.identifier"/>
          <short value="Identification"/>
@@ -191,40 +225,6 @@
             <map value="mp-dataelement9x-542"/>
             <comment value="Author"/>
          </mapping>
-      </element>
-      <!-- MP-2033: relation to the accepted (new) MedicationAgreement -->
-      <element id="Communication.extension">
-         <path value="Communication.extension"/>
-         <slicing>
-            <discriminator>
-               <type value="value"/>
-               <path value="url"/>
-            </discriminator>
-            <rules value="open"/>
-         </slicing>
-      </element>
-      <element id="Communication.extension:relationToNewMedicationAgreement">
-         <path value="Communication.extension"/>
-         <sliceName value="relationToNewMedicationAgreement"/>
-         <short value="RelationToNewMedicationAgreement"/>
-         <definition value="Relation from this reply to the new medication agreement building block that is accepted (possibly with changes)."/>
-         <min value="0"/>
-         <max value="1"/>
-         <type>
-            <code value="Extension"/>
-         </type>
-      </element>
-      <element id="Communication.extension:relationToNewMedicationAgreement.url">
-         <path value="Communication.extension.url"/>
-         <fixedUri value="http://nictiz.nl/fhir/StructureDefinition/ext-Communication.RelationToNewMedicationAgreement"/>
-      </element>
-      <element id="Communication.extension:relationToNewMedicationAgreement.value[x]">
-         <path value="Communication.extension.value[x]"/>
-         <min value="1"/>
-         <type>
-            <code value="Reference"/>
-            <targetProfile value="http://nictiz.nl/fhir/StructureDefinition/mp-MedicationAgreement"/>
-         </type>
       </element>
       <element id="Communication.payload">
          <path value="Communication.payload"/>
