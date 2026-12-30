@@ -36,7 +36,7 @@
       <element id="Extension.value[x]">
          <path value="Extension.value[x]"/>
          <short value="MedicationAgreementAdditionalInformation"/>
-         <definition value="Additional information includes details on the structure of the agreement made that are relevant for pharmacovigilance and fulfillment by the pharmacist. This can be used e.g. to indicate that there was a conscious decision to deviate from the norm or that the agreement is to be structured in a certain way."/>
+         <definition value="Additional information includes details on the structure of the medication agreement. These are important for other prescribers and the supplier."/>
          <alias value="MedicatieafspraakAanvullendeInformatie"/>
          <type>
             <code value="CodeableConcept"/>
