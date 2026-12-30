@@ -81,6 +81,40 @@
             <code value="actionable"/>
          </patternCoding>
       </element>
+      <!-- MP-2033: relation to the accepted (new) DispenseRequest -->
+      <element id="Communication.extension">
+         <path value="Communication.extension"/>
+         <slicing>
+            <discriminator>
+               <type value="value"/>
+               <path value="url"/>
+            </discriminator>
+            <rules value="open"/>
+         </slicing>
+      </element>
+      <element id="Communication.extension:relationToNewDispenseRequest">
+         <path value="Communication.extension"/>
+         <sliceName value="relationToNewDispenseRequest"/>
+         <short value="RelationToNewDispenseRequest"/>
+         <definition value="Relation from this reply to the new dispense request building block that is accepted (possibly with changes)."/>
+         <min value="0"/>
+         <max value="1"/>
+         <type>
+            <code value="Extension"/>
+         </type>
+      </element>
+      <element id="Communication.extension:relationToNewDispenseRequest.url">
+         <path value="Communication.extension.url"/>
+         <fixedUri value="http://nictiz.nl/fhir/StructureDefinition/ext-Communication.RelationToNewDispenseRequest"/>
+      </element>
+      <element id="Communication.extension:relationToNewDispenseRequest.value[x]">
+         <path value="Communication.extension.value[x]"/>
+         <min value="1"/>
+         <type>
+            <code value="Reference"/>
+            <targetProfile value="http://nictiz.nl/fhir/StructureDefinition/mp-DispenseRequest"/>
+         </type>
+      </element>
       <element id="Communication.identifier">
          <path value="Communication.identifier"/>
          <short value="Identification"/>
@@ -192,40 +226,6 @@
             <map value="mp-dataelement9x-542"/>
             <comment value="Author"/>
          </mapping>
-      </element>
-      <!-- MP-2033: relation to the accepted (new) DispenseRequest -->
-      <element id="Communication.extension">
-         <path value="Communication.extension"/>
-         <slicing>
-            <discriminator>
-               <type value="value"/>
-               <path value="url"/>
-            </discriminator>
-            <rules value="open"/>
-         </slicing>
-      </element>
-      <element id="Communication.extension:relationToNewDispenseRequest">
-         <path value="Communication.extension"/>
-         <sliceName value="relationToNewDispenseRequest"/>
-         <short value="RelationToNewDispenseRequest"/>
-         <definition value="Relation from this reply to the new dispense request building block that is accepted (possibly with changes)."/>
-         <min value="0"/>
-         <max value="1"/>
-         <type>
-            <code value="Extension"/>
-         </type>
-      </element>
-      <element id="Communication.extension:relationToNewDispenseRequest.url">
-         <path value="Communication.extension.url"/>
-         <fixedUri value="http://nictiz.nl/fhir/StructureDefinition/ext-Communication.RelationToNewDispenseRequest"/>
-      </element>
-      <element id="Communication.extension:relationToNewDispenseRequest.value[x]">
-         <path value="Communication.extension.value[x]"/>
-         <min value="1"/>
-         <type>
-            <code value="Reference"/>
-            <targetProfile value="http://nictiz.nl/fhir/StructureDefinition/mp-DispenseRequest"/>
-         </type>
       </element>
       <element id="Communication.payload">
          <path value="Communication.payload"/>
