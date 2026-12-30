@@ -46,6 +46,11 @@
             <code value="Reference"/>
             <targetProfile value="http://nictiz.nl/fhir/StructureDefinition/mp-MedicationUse2"/>
          </type>
+         <mapping>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
+            <map value="mp-dataelement9x-1327"/>
+            <comment value="RelatieMedicatiegebruik"/>
+         </mapping>
       </element>
    </differential>
 </StructureDefinition>

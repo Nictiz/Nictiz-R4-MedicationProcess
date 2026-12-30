@@ -47,6 +47,11 @@
             <code value="Reference"/>
             <targetProfile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-PractitionerRole"/>
          </type>
+         <mapping>
+            <identity value="mp-dataset-mp9-300-rc3-20260728"/>
+            <map value="mp-dataelement9x-363"/>
+            <comment value="Voorschrijver"/>
+         </mapping>        
       </element>
    </differential>
 </StructureDefinition>
