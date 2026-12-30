@@ -545,6 +545,43 @@
             <comment value="InstructionsForUse"/>
          </mapping>
       </element>
+      <element id="MedicationRequest.substitution">
+         <path value="MedicationRequest.substitution"/>
+         <definition value="Whether and, if so, which type of substitution is allowed for this prescription, as indicated by the prescriber. Substitution is subject to the legislation of the country of dispensing."/>
+         <alias value="Substitutie"/>
+      </element>
+      <element id="MedicationRequest.substitution.allowed[x]">
+         <path value="MedicationRequest.substitution.allowed[x]"/>
+         <definition value="Whether and, if so, to what extent substitution is allowed."/>
+         <alias value="Substitutie toegestaan"/>
+         <min value="0"/>
+         <type>
+            <code value="boolean"/>
+         </type>
+         <type>
+            <code value="CodeableConcept"/>
+            <binding>
+               <strength value="preferred"/>
+               <valueSet value="http://terminology.hl7.org/ValueSet/v3-ActSubstanceAdminSubstitutionCode"/>
+            </binding>
+         </type>
+      </element>
+      <element id="MedicationRequest.substitution.reason">
+         <path value="MedicationRequest.substitution.reason"/>
+         <label value="Reden"/>
+         <definition value="Reason for the specified substitution requirements (e.g. the medicine is a biological product or because the patient is allergic to an excipient in alternative products)."/>
+         <alias value="Substitutie reden"/>
+         <type>
+            <code value="string"/>
+         </type>
+         <type>
+            <code value="CodeableConcept"/>
+         </type>
+         <binding>
+            <strength value="preferred"/>
+            <valueSet value="http://terminology.hl7.org/ValueSet/snomed-intl-gps"/>
+         </binding>
+      </element>
       <element id="MedicationRequest.priorPrescription">
          <path value="MedicationRequest.priorPrescription"/>
          <short value="RelationMedicationAgreement"/>
